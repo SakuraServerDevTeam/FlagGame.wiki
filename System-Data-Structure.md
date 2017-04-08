@@ -89,6 +89,7 @@ BSON data structure stored in Mongo DB
 }
 ```
 
+## location (value)
 ```json
 {
   "world":"world name (String)",
