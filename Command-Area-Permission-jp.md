@@ -1,4 +1,7 @@
 # コマンド一覧(エリア権限)
+
+[[エリア権限機能|Feature-Area-Permission-jp]]
+
 | コマンド | エイリアス | 概要 | 権限 |
 |---|---|---|---|
 | `/area permission dashboard` | `/area permission d` | 指定されたエリアの権限管理画面を表示します。 | `area.permission.dashboard` |

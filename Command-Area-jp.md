@@ -1,4 +1,7 @@
 # コマンド一覧(エリア)
+
+[[エリア機能|Feature-Area-jp]]
+
 | コマンド | エイリアス | 概要 | 権限 |
 |---|---|---|---|
 | [[/area message [引数...]|Command-Area-Message-jp]] | `/area msg`, `/area m` | エリアメッセージ管理コマンドにアクセスします。 |  |
