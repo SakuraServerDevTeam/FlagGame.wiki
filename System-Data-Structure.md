@@ -55,6 +55,11 @@ BSON data structure stored in Mongo DB
       "loc":"location (Location)"
     }
   },
+  "superjumps":{
+    "loc":"location (Location)",
+    "velocity":"velocity (Vector)",
+    "range":"range (Double)"
+  },
   "areas":{
     "areas":{
       "area id (String)":{
